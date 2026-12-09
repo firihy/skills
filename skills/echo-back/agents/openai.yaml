@@ -1,0 +1,7 @@
+interface:
+  display_name: "Echo Back"
+  short_description: "Confirm shared understanding before proceeding"
+  default_prompt: "Use $echo-back to restate my request and wait. Proceed only when I explicitly authorize continuing."
+
+policy:
+  allow_implicit_invocation: false
